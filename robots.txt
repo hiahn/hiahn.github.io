@@ -3,54 +3,63 @@ Disallow: /assets/
 Disallow: /CNAME
 Disallow: /*.md$
 Disallow: /files/
+Disallow: /charisma/
 
 User-agent: Googlebot-Image
 Disallow: /assets/
 Disallow: /CNAME
 Disallow: /*.md$
 Disallow: /files/
+Disallow: /charisma/
 
 User-agent: Twitterbot
 Disallow: /assets/
 Disallow: /CNAME
 Disallow: /*.md$
 Disallow: /files/
+Disallow: /charisma/
 
 User-agent: Bingbot
 Disallow: /assets/
 Disallow: /CNAME
 Disallow: /*.md$
 Disallow: /files/
+Disallow: /charisma/
 
 User-agent: DuckDuckBot
 Disallow: /assets/
 Disallow: /CNAME
 Disallow: /*.md$
 Disallow: /files/
+Disallow: /charisma/
 
 User-agent: ia_archiver
 Disallow: /assets/
 Disallow: /CNAME
 Disallow: /*.md$
 Disallow: /files/
+Disallow: /charisma/
 
 User-agent: Applebot
 Disallow: /assets/
 Disallow: /CNAME
 Disallow: /*.md$
 Disallow: /files/
+Disallow: /charisma/
 
 User-agent: facebookexternalhit
 Disallow: /assets/
 Disallow: /CNAME
 Disallow: /*.md$
 Disallow: /files/
+Disallow: /charisma/
 
 User-agent: Facebot
 Disallow: /assets/
 Disallow: /CNAME
 Disallow: /*.md$
 Disallow: /files/
+Disallow: /charisma/
 
 User-agent: *
 Disallow: /
